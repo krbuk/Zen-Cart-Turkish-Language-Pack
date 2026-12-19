@@ -45,7 +45,7 @@ Please report wrong or missing translations as a GitHub issue or pull request, o
 
 ### License
 
-Free for everyone to use, modify and share under the GNU General Public License v2, the same license as Zen Cart.
+Free for everyone to use, modify and share under the GNU General Public License v2, the same license as Zen Cart. See [LICENSE](LICENSE).
 
 ---
 
@@ -88,4 +88,4 @@ Hatalı ya da eksik çevirileri GitHub üzerinden issue veya pull request ile ya
 
 ### Lisans
 
-Ücretsizdir; Zen Cart ile aynı lisans olan GNU General Public License v2 kapsamında herkes kullanabilir, değiştirebilir ve paylaşabilir.
+Ücretsizdir; Zen Cart ile aynı lisans olan GNU General Public License v2 kapsamında herkes kullanabilir, değiştirebilir ve paylaşabilir. Bkz. [LICENSE](LICENSE).
