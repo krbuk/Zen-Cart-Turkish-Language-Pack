@@ -1,0 +1,8 @@
+<?php
+$define = [
+    'MODULE_SHIPPING_FREESHIPPER_TEXT_TITLE' => 'ÜCRETSİZ KARGO!',
+    'MODULE_SHIPPING_FREESHIPPER_TEXT_DESCRIPTION' => 'ÜCRETSİZ KARGO',
+    'MODULE_SHIPPING_FREESHIPPER_TEXT_WAY' => 'Teslimat Ücreti Yok',
+];
+
+return $define;

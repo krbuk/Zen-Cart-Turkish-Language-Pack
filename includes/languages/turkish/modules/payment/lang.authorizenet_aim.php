@@ -1,0 +1,62 @@
+<?php
+$define = [
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_ADMIN_TITLE' => 'Authorize.net (AIM)',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_ERROR_CURL_NOT_FOUND' => 'CURL fonksiyonları bulunamadı - Authorize.net AIM ödeme modülü için gereklidir',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_CATALOG_TITLE' => 'Kredi Kartı',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_CREDIT_CARD_TYPE' => 'Kart Türü:',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_CREDIT_CARD_OWNER' => 'Kart Sahibi:',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_CREDIT_CARD_NUMBER' => 'Kart Numarası:',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_CREDIT_CARD_EXPIRES' => 'Son Kullanma Tarihi:',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_CVV' => 'CVV Numarası:',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_POPUP_CVV_LINK' => 'Bu nedir?',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_JS_CC_OWNER' => '* Kredi kartı sahibinin adı en az ' . zen_config('CC_OWNER_MIN_LENGTH') . ' karakter olmalıdır.\n',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_JS_CC_NUMBER' => '* Kredi kartı numarası en az ' . zen_config('CC_NUMBER_MIN_LENGTH') . ' karakter olmalıdır.\n',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_JS_CC_CVV' => '* Kredi kartının arkasındaki 3 veya 4 haneli CVV numarası girilmelidir.\n',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_DECLINED_MESSAGE' => 'Kredi kartınız bu nedenle onaylanamadı. Lütfen bilgileri düzeltip tekrar deneyin veya yardım için bizimle iletişime geçin.',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_ERROR' => 'Kredi Kartı Hatası!',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_COMM_ERROR' => 'Bir iletişim hatası nedeniyle ödeme işlenemedi. Tekrar deneyebilir veya yardım için bizimle iletişime geçebilirsiniz.',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_ENTRY_REFUND_BUTTON_TEXT' => 'İade Yap',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_REFUND_CONFIRM_ERROR' => 'Hata: İade yapmak istediniz ancak Onay kutusunu işaretlemediniz.',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_INVALID_REFUND_AMOUNT' => 'Hata: İade talep ettiniz ancak geçersiz bir tutar girdiniz.',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_CC_NUM_REQUIRED_ERROR' => 'Hata: İade talep ettiniz ancak kredi kartı numarasının son 4 hanesini girmediniz.',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_REFUND_INITIATED' => 'İade Başlatıldı. İşlem No: %1$s - Onay Kodu: %2$s',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_CAPTURE_CONFIRM_ERROR' => 'Hata: Tahsilat yapmak istediniz ancak Onay kutusunu işaretlemediniz.',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_ENTRY_CAPTURE_BUTTON_TEXT' => 'Tahsil Et',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_INVALID_CAPTURE_AMOUNT' => 'Hata: Tahsilat talep ettiniz ancak bir tutar girmeniz gerekiyor.',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_TRANS_ID_REQUIRED_ERROR' => 'Hata: Bir İşlem No belirtmeniz gerekiyor.',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_CAPT_INITIATED' => 'Tahsilat başlatıldı. Tutar: %1$s. İşlem No: %2$s - Onay Kodu: %3$s',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_ENTRY_VOID_BUTTON_TEXT' => 'İptal Et',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_VOID_CONFIRM_ERROR' => 'Hata: İptal talep ettiniz ancak Onay kutusunu işaretlemediniz.',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_VOID_INITIATED' => 'İptal Başlatıldı. İşlem No: %1$s - Onay Kodu: %2$s ',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_ENTRY_REFUND_TITLE' => '<strong>İade İşlemleri</strong>',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_ENTRY_REFUND' => 'Müşterinin kredi kartına buradan para iadesi yapabilirsiniz:',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_REFUND_CONFIRM_CHECK' => 'Niyetinizi onaylamak için bu kutuyu işaretleyin: ',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_ENTRY_REFUND_AMOUNT_TEXT' => 'İade etmek istediğiniz tutarı girin',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_ENTRY_REFUND_CC_NUM_TEXT' => 'İade yaptığınız kredi kartının son 4 hanesini girin.',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_ENTRY_REFUND_TRANS_ID' => 'Orijinal İşlem No\'yu girin:',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_ENTRY_REFUND_TEXT_COMMENTS' => 'Notlar (Sipariş Geçmişinde gösterilir):',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_ENTRY_REFUND_DEFAULT_MESSAGE' => 'İade Yapıldı',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_ENTRY_REFUND_SUFFIX' => 'Bir siparişi en fazla tahsil edilmiş tutar kadar iade edebilirsiniz. İlk siparişte kullanılan kredi kartı numarasının son 4 hanesini girmeniz gerekir.<br>İadeler orijinal işlem tarihinden itibaren 120 gün içinde yapılmalıdır.',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_ENTRY_CAPTURE_TITLE' => '<strong>Tahsilat İşlemleri</strong>',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_ENTRY_CAPTURE' => 'Daha önce provizyon alınmış tutarları buradan tahsil edebilirsiniz:',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_ENTRY_CAPTURE_AMOUNT_TEXT' => 'Tahsil edilecek tutarı girin: ',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_CAPTURE_CONFIRM_CHECK' => 'Niyetinizi onaylamak için bu kutuyu işaretleyin: ',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_ENTRY_CAPTURE_TRANS_ID' => 'Orijinal İşlem No\'yu girin: ',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_ENTRY_CAPTURE_TEXT_COMMENTS' => 'Notlar (Sipariş Geçmişinde gösterilir):',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_ENTRY_CAPTURE_DEFAULT_MESSAGE' => 'Daha önce provizyon alınmış tutar tahsil edildi.',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_ENTRY_CAPTURE_SUFFIX' => 'Tahsilatlar orijinal provizyondan itibaren 30 gün içinde yapılmalıdır. Bir sipariş yalnızca BİR KEZ tahsil edilebilir. <br>Lütfen belirtilen tutarın doğru olduğundan emin olun.<br>Tutarı boş bırakırsanız bunun yerine orijinal tutar kullanılır.',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_ENTRY_VOID_TITLE' => '<strong>İşlem İptalleri</strong>',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_ENTRY_VOID' => 'Henüz kesinleşmemiş bir işlemi veya tahsil edilmemiş bir provizyonu iptal edebilirsiniz.<br>Kesinleşmemiş İşlem No\'yu veya tahsil edilmemiş Onay No\'yu girin:',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_VOID_CONFIRM_CHECK' => 'Niyetinizi onaylamak için bu kutuyu işaretleyin:',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_ENTRY_VOID_TEXT_COMMENTS' => 'Notlar (Sipariş Geçmişinde gösterilir):',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_ENTRY_VOID_DEFAULT_MESSAGE' => 'İşlem İptal Edildi',
+    'MODULE_PAYMENT_AUTHORIZENET_AIM_ENTRY_VOID_SUFFIX' => 'İptaller, orijinal işlem günlük toplu işlemde kesinleşmeden önce tamamlanmalıdır.',
+];
+
+if (zen_config('MODULE_PAYMENT_AUTHORIZENET_AIM_STATUS') === 'True') {
+    $define['MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_DESCRIPTION'] = '<a rel="noreferrer noopener" target="_blank" href="https://account.authorize.net/">Authorize.net Üye İşyeri Girişi</a>' . (zen_config('MODULE_PAYMENT_AUTHORIZENET_AIM_TESTMODE') !== 'Production' ? '<br><br>Test Bilgileri:<br><b>Otomatik Onaylanan Kredi Kartı Numaraları:</b><br>Visa#: 4007000000027<br>MC#: 5424000000000015<br>Discover#: 6011000000000012<br>AMEX#: 370000000000002<br><br><b>Not:</b> Bu kredi kartı numaraları canlı modda ret, test modunda onay döndürür. Son kullanma tarihi olarak ileri bir tarih, CVV kodu olarak herhangi bir 3 veya 4 (AMEX) haneli sayı kullanılabilir.<br><br><b>Otomatik Reddedilen Kredi Kartı Numarası:</b><br><br>Kart #: 4222222222222<br><br>Bu kart numarası, test amacıyla ret bildirimleri almak için kullanılabilir.<br><br>' : '') . '<br><br>Ayrıntılı kurulum talimatları için <a href="https://docs.zen-cart.com/user/payment/authorizenet_aim/" rel="noreferrer noopener" target="_blank">AIM Kurulum SSS makalesine</a> bakın.';
+} else {
+    $define['MODULE_PAYMENT_AUTHORIZENET_AIM_TEXT_DESCRIPTION'] = '<a rel="noreferrer noopener" target="_blank" href="https://reseller.authorize.net/application?resellerId=10023">Hesap Açmak İçin Buraya Tıklayın</a><br><br><a rel="noreferrer noopener" target="_blank" href="https://account.authorize.net/">Authorize.net Üye İşyeri Alanı</a><br><br><strong>Gereksinimler:</strong><br><hr>*<strong>Authorize.net Hesabı</strong> (kaydolmak için yukarıdaki bağlantıya bakın)<br>*<strong>CURL gereklidir</strong> ve barındırma firmanız tarafından PHP\'ye SSL desteğiyle derlenmiş OLMALIDIR<br>*Üye İşyeri Alanınızdan alınabilen <strong>Authorize.net kullanıcı adı ve işlem anahtarı</strong><br><br>Ayrıntılı kurulum talimatları için <a href="https://docs.zen-cart.com/user/payment/authorizenet_aim/" rel="noreferrer noopener" target="_blank">AIM Kurulum SSS makalesine</a> bakın.';
+}
+
+return $define;
