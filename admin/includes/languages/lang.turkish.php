@@ -9,6 +9,46 @@
 
 @setlocale(LC_TIME, ['tr_TR', 'tr_TR.utf8', 'tr_TR.UTF-8', 'tr', 'Turkish_Turkey.1254']);
 
+// -----
+// Turkish month and day names. zcDate takes its language from the server's
+// LC_TIME locale; when the tr_TR locale is not installed on the server (or the
+// intl extension is missing), dates would be shown in English. This subclass
+// always puts the Turkish names in place of %A, %a, %B and %b.
+//
+if (!class_exists('zcDateTurkish', false) && class_exists('zcDate')) {
+    class zcDateTurkish extends zcDate
+    {
+        protected const TR_MONTHS = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
+        protected const TR_MONTHS_SHORT = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
+        protected const TR_DAYS = ['Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi', 'Pazar'];
+        protected const TR_DAYS_SHORT = ['Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt', 'Paz'];
+
+        public function output(string $format, int $timestamp = 0, ?string $calendar_locale = null): false|string
+        {
+            if ($timestamp === 0) {
+                $timestamp = time();
+            }
+            // Markers are control characters, which every formatter copies through unchanged.
+            $marked = str_replace(['%B', '%b', '%A', '%a'], ["\x01", "\x02", "\x03", "\x04"], $format);
+            $output = parent::output($marked, $timestamp, $calendar_locale);
+            if (!is_string($output)) {
+                return $output;
+            }
+            $month = (int)date('n', $timestamp) - 1;
+            $day = (int)date('N', $timestamp) - 1;
+            return str_replace(
+                ["\x01", "\x02", "\x03", "\x04"],
+                [self::TR_MONTHS[$month], self::TR_MONTHS_SHORT[$month], self::TR_DAYS[$day], self::TR_DAYS_SHORT[$day]],
+                $output
+            );
+        }
+    }
+}
+global $zcDate;
+if (class_exists('zcDateTurkish', false) && (!isset($zcDate) || get_class($zcDate) === 'zcDate')) {
+    $zcDate = new zcDateTurkish();
+}
+
 // locale-specific strings that are used in the date functions;
 $define_locales = [
     'ADMIN_NAV_DATE_TIME_FORMAT' => '%A %d %b %Y %X',
