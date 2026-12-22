@@ -87,7 +87,7 @@ $define = [
     'BUTTON_GOTO_PROD_DETAILS_ALT' => 'Bu Ürünün Ayrıntılarına Git',
     'BUTTON_MORE_REVIEWS_ALT' => 'Daha Fazla Yorum Oku',
     'BUTTON_VIEW_ALL_ALT' => 'Tümünü Görüntüle',
-    'BUTTON_ASK_A_QUESTION_ALT' => 'Soru Sor',
+    'BUTTON_ASK_A_QUESTION_ALT' => 'Ürün hakkında soru sor',
 ];
 
 return $define;
